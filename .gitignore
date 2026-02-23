@@ -1,0 +1,29 @@
+# Backend (Django)
+db.sqlite3
+__pycache__/
+venvn/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.pot
+*.mo
+*.swp
+*.swo
+*.~
+*.bak
+*.tmp
+*.env
+.env*
+# Django static/media
+static/
+media/
+
+# Frontend (Nuxt/Vue)
+djob_frontend/node_modules/
+djob_frontend/.nuxt/
+djob_frontend/dist/
+djob_frontend/.env
+# OS files
+.DS_Store
+Thumbs.db
